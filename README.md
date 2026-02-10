@@ -23,7 +23,7 @@ This repository contains my completed projects showcasing data analysis, machine
 - [View Project](./InvestigatingNetflixMovies)
 
 ### 4. 📀 Predicting Movie Rental Duration
-- **Skills**: Regression, Feature Engineering, Model Evaluation
+- **Skills**: Regression, Feature Engineering, Model Evaluation, Cross-validation
 - **Tools**: Python, Scikit-learn, Numpy
 - **Description**: Predicting movie rental duration
 - [View Project](./PredictingMovieRentalDuration)
@@ -33,6 +33,26 @@ This repository contains my completed projects showcasing data analysis, machine
 - **Tools**: Python, Scikit-learn, Pandas
 - **Description**: Predicting the type of crop and identifying the single most importance feature for predictive performance.
 - [View Project](./PredictiveModelingAgriculture)
+
+## 📈 Skills Demonstrated
+
+- **Machine Learning**: Classification (Binary & Multi-class), Regression, Clustering
+- **Data Processing**: Cleaning, Feature Engineering, Scaling, data preprocessing
+- **Model Evaluation**: Accuracy, F1-Score
+- **Data Visualization**: Matplotlib, Seaborn, Statistical Plots
+- **Python Libraries**: Pandas, NumPy, Scikit-learn
+
+## 📂 Project Structure
+```
+ds-projects/
+├── ClusteringAntarcticPenguinSpecies/
+├── HRAnalytics/
+├── InvestigatingNetflixMovies/
+├── PredictingMovieRentalDuration/
+├── PredictiveModelingAgriculture/
+├── .gitignore
+└── README.md
+```
 
 ## Data Sources
 All datasets were sourced from Kaggle's open data community
